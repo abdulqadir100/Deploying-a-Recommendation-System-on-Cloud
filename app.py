@@ -4,6 +4,7 @@
 # In[ ]:
 
 
+import utils.session
 import numpy as np
 from flask import Flask,render_template,request
 from recommendation_engine import Movie_recomendation_system,Recommendation_tools
